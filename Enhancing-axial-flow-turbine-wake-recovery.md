@@ -1,0 +1,1 @@
+Mount vortex generators on the nacelle to create a similar [flow field as a cross-flow turbine](https://drive.google.com/file/d/0BwMVIAlxIxfZR09hQXFHWFNUem8/view?usp=sharing).
