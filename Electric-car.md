@@ -5,6 +5,8 @@ My ideas for an electric car project.
 
 Rather than use conventional accelerator and brake pedals, control similar to a bicycle, and allow the driver/passengers to put energy into the system. Torque from motor proportional to torque on pedals, and pedal load increases with motor load. Backpedal to stop.
 
+Driver could exert the same amount of effort required to bike at e.g., 14 mph, but would be able to travel 65 mph. 
+
 
 ## Body
 
