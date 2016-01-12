@@ -1,0 +1,1 @@
+* Predict how long it will take an animal to be adopted
