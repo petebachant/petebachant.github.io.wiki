@@ -1,0 +1,1 @@
+Find optimum layout with one wind direction, then weight the metrics (dx, dy, angle, etc.) used to describe the layout based on the cubed flow speed and direction statistics.
