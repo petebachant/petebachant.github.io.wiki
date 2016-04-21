@@ -1,0 +1,1 @@
+Testing if Gollum can merge simultaneous edits.
