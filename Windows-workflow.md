@@ -1,3 +1,5 @@
+## Setup
+
 Getting my system setup for work on Windows:
 
 1. Install [Chocolatey](https://chocolatey.org/)
@@ -17,3 +19,20 @@ Getting my system setup for work on Windows:
 8. [Configure Git](http://swcarpentry.github.io/git-novice/02-setup.html)
 9. Install SolidWorks once needed
 10. Install MS Office if absolutely necessary (try to use online versions if possible)
+
+
+## Getting started on a project
+
+1. Open a Git Bash terminal
+2. `cd` to the project directory (create it first if necessary)
+3. Open Atom there with `atom .`
+4. If this is a Python project, open a Jupyter QtConsole instance in a new command prompt with `start jupyter qtconsole`
+5. If any Python code will be edited, execute
+
+    ```
+    %load_ext autoreload
+    %autoreload 2
+    ```
+
+6. If any plots will be generated, use `%matplotlib inline`
+7. For other tasks, write a `Makefile` and execute these from the terminal
