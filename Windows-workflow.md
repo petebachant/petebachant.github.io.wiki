@@ -35,4 +35,4 @@ Getting my system setup for work on Windows:
     ```
 
 6. If any plots will be generated, use `%matplotlib inline`
-7. For other tasks, write a `Makefile` and execute these from the terminal
+7. For other tasks, write some scripts and/or a `Makefile` and execute these from the terminal
