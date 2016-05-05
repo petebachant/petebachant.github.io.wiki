@@ -12,7 +12,7 @@
 
 ## Cons
 
-* Can't diff binary files, e.g., SolidWorks models
+* Can't diff/merge binary files, e.g., SolidWorks models, Word documents, Excel spreadsheets
 
 
 ## Methods
