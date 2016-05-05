@@ -27,8 +27,13 @@ These can be kept on some other cloud drive, e.g., Dropbox, and linked in the RE
 These usually shouldn't be committed to the repo unless they are very small in size. They can be zipped up and put on a cloud drive or [Figshare](http://figshare.com), then the repo can contain a script or function for downloading the raw data.
 
 
-## Experiment repos versus paper repos
+### Experiment repos versus paper repos
 
 Currently, I create a repo for each experiment, and another for each paper about that experiment. Others may like to include everything in one. I haven't done this yet since there have sometimes been multiple papers about one experiment, and including all in there may detract from the experimental repo's purpose for disseminating the data/software. 
 
 One technique I have played with a little is adding experiment repos as submodules to paper repos. This is especially helpful if working with multiple experiments. Submodules also track which version of the experiment repo was used for each paper automatically, which is convenient. See https://github.com/petebachant/CFT-Re-dep-paper for an example of submodule usage in a paper repo.
+
+
+## Figures
+
+If figure files are small, there isn't much harm in committing them, though it's probably not the best practice. A better alternative would be to include submodules of the projects used to create the figures, so they can be created automatically.
