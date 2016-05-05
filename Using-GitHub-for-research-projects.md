@@ -3,7 +3,7 @@
 * Track changes to all files: software, notes, etc. (really just a benefit of Git)
 * Issue tracker provides a history of though processes and conversation behind solving problems
 * Easy to create a website for each project by pushing an `index.html` file to the `gh-pages` branch
-* Can use Git Large File Storage to version files
+* Can use Git Large File Storage to version large files without taking up a huge amount of disk space
 * `README.md` provides a nice "home base" for each project, stating its purpose, how it works, etc.
 * Issue tracker can be made into a board using https://waffle.io
 * Pull requests allow others to suggest improvements without needing write access
