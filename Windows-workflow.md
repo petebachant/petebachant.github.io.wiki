@@ -2,7 +2,7 @@
 
 Getting my system setup for work on Windows:
 
-1. Install [Chocolatey](https://chocolatey.org/)
+1. Install [Chocolatey](https://chocolatey.org/) (a package manager)
 2. Install [Anaconda (Python 3.5)](http://continuum.io/downloads)
 3. Install Python packages via `conda` packages (TODO: add these)
 4. Install Python packages via `pip` (TODO: add these)
