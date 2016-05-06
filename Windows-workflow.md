@@ -9,7 +9,7 @@ Getting my system setup for work on Windows:
 3. Install necessary packages via Chocolatey (run in command prompt with admin privs):
 
     ```
-    choco install git jabref miktex texstudio gimp inkscape sumatrapdf virtualbox
+    choco install googlechrome git jabref miktex texstudio gimp inkscape sumatrapdf virtualbox
     ```
 
 4. Install Insync or Google Drive
