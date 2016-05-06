@@ -8,6 +8,9 @@
 * Issue tracker can be made into a board using https://waffle.io
 * Pull requests allow others to suggest improvements without needing write access
 * Can experiment with software changes (using branches) without losing any work
+* Issue tracker can be used to automatically document how issues were solved by linking to commits, e.g., by putting issue numbers in commit messages:
+
+    git commit -am "Fix bug in calculating C_P; resolves #52"
 
 
 ## Cons
