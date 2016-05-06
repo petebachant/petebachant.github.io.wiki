@@ -10,8 +10,9 @@
 * Can experiment with software changes (using branches) without losing any work
 * Issue tracker can be used to automatically document how issues were solved by linking to commits, e.g., by putting issue numbers in commit messages:
 
+    ```bash
     git commit -am "Fix bug in calculating C_P; resolves #52"
-
+    ```
 
 ## Cons
 
