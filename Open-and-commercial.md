@@ -1,0 +1,1 @@
+Could a company that makes physical products be open and still successful? That is, could the company share all product design data, engineering knowledge, etc., but simply beat the competition fair-and-square with superior execution, or will they never make the invested R&D resources back, while others take the ideas to market?
