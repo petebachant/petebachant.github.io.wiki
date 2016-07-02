@@ -7,3 +7,4 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * Laundry basket with clean/dirty indicator
 * Bicycle detection system for cars
 * Aero bar tape to help profile of normal handlebars
+* Automated trading for charity or social program
