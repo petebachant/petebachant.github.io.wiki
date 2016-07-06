@@ -8,3 +8,4 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * Bicycle detection system for cars
 * Aero bar tape to help profile of normal handlebars
 * Automated trading for charity or social program
+* Phone app that takes audio samples from cycling race commentary and plays them in response to a rider's performance via GPS 
