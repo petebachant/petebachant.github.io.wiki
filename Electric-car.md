@@ -1,4 +1,4 @@
-My ideas for an electric car project.
+My ideas for an electric car project. This may already be in progress: http://www.rahtmobile.com/
 
 
 ## Control interface
