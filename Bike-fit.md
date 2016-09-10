@@ -46,4 +46,4 @@
 
 * Saddle height at 27.5" caused some right knee pain, which went away moving down to 27". 
 * Longer stem seemed to help with lower back pain. 
-* Knee pain on 90 mile ride from ME to NH seems to have been caused by either cleats too far back or "mashing" pedaling style.
+* Knee pain on [90 mile ride from ME to NH](https://www.strava.com/activities/699567204) seems to have been caused by either cleats too far back or "mashing" pedaling style.
