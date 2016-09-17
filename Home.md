@@ -9,6 +9,8 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * Aero bar tape to help profile of normal handlebars
 * Automated trading for charity or social program
 * Phone app that takes audio samples from cycling race commentary and plays them in response to a rider's performance via GPS
+* [[Latching jack screw]] (to replace D-Tuna in Floyd Rose bridges)
+* [[Bottle lock mount]]
 
 
 ## Research ideas
