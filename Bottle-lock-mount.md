@@ -1,0 +1,1 @@
+Bottle shaped outer shell with mounts for a link type lock holder inside.
