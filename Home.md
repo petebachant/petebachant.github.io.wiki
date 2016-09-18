@@ -11,6 +11,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * Phone app that takes audio samples from cycling race commentary and plays them in response to a rider's performance via GPS
 * [[Latching jack screw]] (to replace D-Tuna in Floyd Rose bridges)
 * [[Bottle lock mount]]
+* [[OpenFOAM distribution for wind energy]]
 
 
 ## Research ideas
