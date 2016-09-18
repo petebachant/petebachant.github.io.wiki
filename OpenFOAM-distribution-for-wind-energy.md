@@ -1,0 +1,1 @@
+Would include turbinesfoam and foamPy. foamPy would need be able to automatically create cases. Include tutorials for sliding mesh stuff, parameter sweeps, etc. Maybe even ship a virtual machine for Windows with Anaconda Python installed as well.
