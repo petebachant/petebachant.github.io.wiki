@@ -12,6 +12,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * [[Latching jack screw]] (to replace D-Tuna in Floyd Rose bridges)
 * [[Bottle lock mount]]
 * [[OpenFOAM distribution for wind energy]]
+* [[OpenFOAM virtual wind tunnel]]
 
 
 ## Research ideas
