@@ -13,6 +13,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * [[Bottle lock mount]]
 * [[OpenFOAM distribution for wind energy]]
 * [[OpenFOAM virtual wind tunnel]]
+* [[Foil data Python package]]
 
 
 ## Research ideas
