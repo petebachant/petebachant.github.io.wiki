@@ -19,6 +19,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * [[Bottle lock mount]]
 * [[Guitar case for bike rack]]
 * Aero bar tape to improve profile of standard bars
+* [[Bike trailer]]
 
 
 ## Research ideas
