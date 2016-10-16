@@ -1,1 +1,0 @@
-Like Tubus Tara except a platform can easily be attached to allow top loads and panniers.
