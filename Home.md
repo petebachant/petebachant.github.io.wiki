@@ -20,7 +20,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * [[Guitar case for bike rack]]
 * Aero bar tape to improve profile of standard bars
 * [[Bike trailer]]
-* [[Front bike rack with removable platform]]
+* [[Front bike rack]]
 
 
 ## Research ideas
