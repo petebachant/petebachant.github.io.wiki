@@ -24,19 +24,18 @@
 * Seatpost type: setback
 
 
-## 51 cm Jamis Quest
+## 54 cm Specialized Diverge Comp
 
 ### Current measurements
 
 * Crank length: 172.5 mm 
-* Stem length: 110 mm 
-* Crank axis to top of saddle: 27" (68.6 cm) 
-* Saddle tip to handlebars: 19 3/16" (was 19 5/8" but knees hurt) 
-* Stack: 562 mm 
-* Reach: 368 mm 
-* Seatbones to BB horizontal (corner of saddle): 9 15/16" 
-* Saddle angle: 2.3 deg nose up (very rough since floor is not level) 
-* Sitbones to bars: 27.25"
+* Stem length: 100 mm 
+* Crank axis to top of saddle: 27 3/8" (69.5 cm) 
+* Saddle tip to handlebars: 20 3/16"
+* Saddle tilt: About 2 degrees nose-up
+* Stack: 565 mm 
+* Reach: 380 mm 
+* Sitbones to bars: 28.25"
 * Left foot heel to ball: 7.75"
 * Right foot heel to ball: 7.75" 
 * Cleats are about 7.75" from the back of the shoe.
@@ -44,6 +43,6 @@
 
 ## General observations
 
-* Saddle height at 27.5" caused some right knee pain, which went away moving down to 27". 
-* Longer stem seemed to help with lower back pain. 
-* Knee pain on [90 mile ride from ME to NH](https://www.strava.com/activities/699567204) seems to have been caused by either cleats too far back or "mashing" pedaling style.
+* Saddle height at 27.5" caused some right knee pain, which went away moving down to 27". However, see below.
+* Knee pain on [90 mile ride from ME to NH](https://www.strava.com/activities/699567204) seems to have been caused by pedaling with knees bowed outward.
+* Longer stem with 51 cm Quest seemed to help with lower back pain. 
