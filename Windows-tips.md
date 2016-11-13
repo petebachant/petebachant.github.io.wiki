@@ -2,4 +2,6 @@ On ZBook 14 G2 (and other HP laptops) there is an annoying high-pitched whine wi
 
 * ~~Audio drivers~~
 * ~~Intel Processor Graphics~~
-* WiFi drivers
+* ~~WiFi drivers~~
+* Bluetooth drivers
+* ~~Using high performance power scheme~~
