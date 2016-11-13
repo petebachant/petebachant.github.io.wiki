@@ -1,0 +1,1 @@
+On ZBook 14 G2 (and other HP laptops) the Realtek audio drivers seem to cause an annoying high-pitched whine. Remove the drivers and let Windows use its own, and things are fine.
