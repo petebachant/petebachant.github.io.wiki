@@ -45,5 +45,5 @@
 ## General observations
 
 * Saddle height at 27.5" caused some right knee pain, which went away moving down to 27". However, see below.
-* Knee pain on [90 mile ride from ME to NH](https://www.strava.com/activities/699567204) seems to have been caused by pedaling with knees bowed outward.
+* Knee pain on [90 mile ride from ME to NH](https://www.strava.com/activities/699567204) seems to have been caused by pedaling with knees bowed outward or maybe from saddle too far back.
 * Longer stem with 51 cm Quest seemed to help with lower back pain. 
