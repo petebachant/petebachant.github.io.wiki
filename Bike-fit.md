@@ -33,10 +33,11 @@
 * Crank axis to top of saddle: 27" (68.6 cm) 
 * Saddle tip to handlebars: 20" (50.8 cm)
 * Saddle tip to crank axis: 1.75"
+* Saddle tip to sit bones: 7.75"
 * Saddle tilt: About 2 degrees nose-up
 * Stack: 565 mm 
 * Reach: 380 mm 
-* Sitbones to bars: 27.5"
+* Sit bones to bars: 27.5"
 * Left foot heel to ball: 7.75"
 * Right foot heel to ball: 7.75" 
 * Cleats are about 7.75" from the back of the shoe.
