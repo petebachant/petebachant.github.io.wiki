@@ -31,3 +31,4 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 ## Product ideas
 
 * Laundry basket with clean/dirty indicator
+* Terry cloth thumb wrap for gloves/mittens
