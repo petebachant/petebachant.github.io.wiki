@@ -10,6 +10,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * [[OpenFOAM distribution for wind energy]]
 * [[OpenFOAM virtual wind tunnel]]
 * [[Foil data Python package]]
+* MIDI light control that follows input signal (so no programming/backing track needed)
 
 
 ## Project ideas
@@ -32,3 +33,4 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 
 * Laundry basket with clean/dirty indicator
 * Terry cloth thumb wrap for gloves/mittens
+* Physically stretchable phone screen to turn into tablet
