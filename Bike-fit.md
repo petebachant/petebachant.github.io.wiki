@@ -30,10 +30,10 @@
 
 * Crank length: 172.5 mm 
 * Stem length: 100 mm 
-* Crank axis to top of saddle: 27" (68.6 cm) 
-* Saddle tip to handlebars: 20" (50.8 cm)
-* Saddle tip to crank axis: 1.75"
-* Saddle tip to sit bones: 7.75"
+* Crank axis to top of saddle: 26.8 in (68.1 cm) 
+* Saddle tip to handlebars: 20 in (50.8 cm)
+* Saddle tip to crank axis: 1.75 in
+* Saddle tip to sit bones: 7.75 in
 * Saddle tilt: About 2 degrees nose-up
 * Stack: 565 mm 
 * Reach: 380 mm 
