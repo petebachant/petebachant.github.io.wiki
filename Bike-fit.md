@@ -39,7 +39,7 @@
 * Reach: 380 mm 
 * Sit bones to bars: 27.5"
 * Left foot heel to ball: 7.75"
-* Right foot heel to ball: 7.75" 
+* Right foot heel to ball: 7.5" 
 * Cleats are about 7.75" from the back of the shoe.
 
 
