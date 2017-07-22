@@ -28,19 +28,19 @@
 
 ### Current measurements
 
-* Crank length: 172.5 mm 
-* Stem length: 100 mm 
-* Crank axis to top of saddle: 26.8 in (68.1 cm) 
-* Saddle tip to handlebars: 20 in (50.8 cm)
-* Saddle tip to crank axis: 1.75 in
-* Saddle tip to sit bones: 7.75 in
-* Saddle tilt: About 2 degrees nose-up
+* Crank length: 172.5 mm (fitter recommended 170 mm)
+* Stem length: 100 mm (fitter recommended 90 mm)
+* Crank axis to top of saddle: 27.13 in (68.9 cm) 
+* Saddle tip to handlebars: 19.5 in (49.5 cm) -- with 90 mm stem
+* Saddle tip to crank axis: 2.0 in
+* Saddle tip to sit bones: 8.0 in
+* Saddle tilt: About 3 degrees nose-up (measured with a book on top to contact highest points) -- fitter recommended about 1 degree
 * Stack: 565 mm 
 * Reach: 380 mm 
 * Sit bones to bars: 27.5"
 * Left foot heel to ball: 7.5"
 * Right foot heel to ball: 7.5" 
-* Cleats are about 7.25" from the approximate heel location.
+* Cleats are about 7.25" from the approximate heel location (fitter moved inward to widen stance and give right foot some toe out)
 
 
 ## General observations
