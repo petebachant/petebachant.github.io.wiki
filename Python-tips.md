@@ -88,3 +88,10 @@ Add to Path
 ## Packaging guide 
 
 https://packaging.python.org/en/latest/index.html
+
+
+## Anaconda on Windows
+
+__This is probably very outdated.__
+
+Delete start menu shortcuts to fix issues with icons not showing up correctly. Create shortcut to `ipython-script.py`, edit so it opens with `pythonw.exe`, change icon, then pin to taskbar
