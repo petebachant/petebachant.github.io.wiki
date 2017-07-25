@@ -43,6 +43,22 @@
 * Cleats are about 7.25" from the approximate heel location (fitter moved inward to widen stance and give right foot some toe out)
 
 
+## 53 cm Niner NLT-9 Steel
+
+### Current measurements
+
+* Crank length: 172.5 mm
+* Stem length: 90 mm
+* Crank axis to top of saddle:
+* Saddle tip to handlebars:
+* Saddle tip to crank axis: 2.0 in
+* Saddle tip to sit bones: 8.0 in
+* Saddle tilt: Level (using book on top)
+* Stack:
+* Reach:
+* Sit bones to bars:
+
+
 ## General observations
 
 * Saddle height at 27.5" caused some right knee pain, which went away moving down to 27". However, see below.
