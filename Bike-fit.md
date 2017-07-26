@@ -43,7 +43,7 @@
 * Cleats are about 7.25" from the approximate heel location (fitter moved inward to widen stance and give right foot some toe out)
 
 
-## 53 cm Niner NLT-9 Steel
+## 53 cm Niner RLT-9 Steel
 
 ### Current measurements
 
