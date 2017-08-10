@@ -30,14 +30,14 @@
 
 * Crank length: 172.5 mm (fitter recommended 170 mm)
 * Stem length: 100 mm (fitter recommended 90 mm)
-* Crank axis to top of saddle: 27.13 in (68.9 cm) 
-* Saddle tip to handlebars: 19.5 in (49.5 cm) -- with 90 mm stem
-* Saddle tip to crank axis: 2.0 in
+* Crank axis to top of saddle: 26.625
+* Saddle tip to handlebars: 20.25 in
+* Saddle tip to crank axis: 2.0 in (may be out of date; check)
 * Saddle tip to sit bones: 8.0 in
-* Saddle tilt: About 3 degrees nose-up (measured with a book on top to contact highest points) -- fitter recommended about 1 degree
+* Saddle tilt: About 2 degrees nose-up (measured with a book on top to contact highest points) -- fitter recommended about 1 degree
 * Stack: 565 mm 
 * Reach: 380 mm 
-* Sit bones to bars: 27.5"
+* Sit bones to bars: 28.25"
 * Left foot heel to ball: 7.5"
 * Right foot heel to ball: 7.5" 
 * Cleats are about 7.25" from the approximate heel location (fitter moved inward to widen stance and give right foot some toe out)
@@ -63,4 +63,5 @@
 
 * Saddle height at 27.5" caused some right knee pain, which went away moving down to 27". However, see below.
 * Knee pain on [90 mile ride from ME to NH](https://www.strava.com/activities/699567204) seems to have been caused by pedaling with knees bowed outward or maybe from saddle too far back.
-* Longer stem with 51 cm Quest seemed to help with lower back pain. 
+* Longer stem with 51 cm Quest seemed to help with lower back pain.
+* After getting pro bike fit, then moving saddle back 3/4 in or so, was getting really bad knee pain, especially on the left. Moving saddle down about 1/2 in helped massively. Probably has something to do with pedaling heel up versus down.
