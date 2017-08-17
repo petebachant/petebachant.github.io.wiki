@@ -19,8 +19,8 @@
 * Seat tube range CT: 52.5--53 cm
 * Stem length: 9.7--10.3 cm
 * BB saddle position: 64.8--66.8 cm (25.5--26.3 in)
-* Saddle handlebar: 52.2--52.8 cm
-* Saddle setback: 5.3--5.7 cm
+* Saddle handlebar: 52.2--52.8 cm (20.55--20.79 in)
+* Saddle setback: 5.3--5.7 cm (2.09--2.24 in)
 * Seatpost type: setback
 
 
