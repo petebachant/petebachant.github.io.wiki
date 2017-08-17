@@ -14,6 +14,8 @@
 
 ### The Eddy fit
 
+![image](https://user-images.githubusercontent.com/4604869/29390596-55d892be-82bf-11e7-8b0b-06f8597fc3dd.png)
+
 * Top tube length: 53.5--53.9 cm
 * Seat tube range CC: 50.9--51.4 cm
 * Seat tube range CT: 52.5--53 cm
