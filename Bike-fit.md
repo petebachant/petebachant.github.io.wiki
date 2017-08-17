@@ -2,27 +2,27 @@
 
 ### Input data
 
-* Actual inseam: 30.25 in
-* Trunk: 27 in
-* Forearm: 13 in
-* Arm: 23.5 in
-* Thigh: 23 in
-* Lower leg: 20 in
-* Sternal notch: 54.63 in
-* Total height: 68 in
+* Actual inseam: 31.5 in
+* Trunk: 27.5 in
+* Forearm: 12 in
+* Arm: 22.5 in
+* Thigh: 22.5 in
+* Lower leg: 20.25 in
+* Sternal notch: 55.25 in
+* Total height: 67.5 in
 
 
 ### The Eddy fit
 
 ![image](https://user-images.githubusercontent.com/4604869/29390596-55d892be-82bf-11e7-8b0b-06f8597fc3dd.png)
 
-* Top tube length: 53.5--53.9 cm
-* Seat tube range CC: 50.9--51.4 cm
-* Seat tube range CT: 52.5--53 cm
-* Stem length: 9.7--10.3 cm
-* BB saddle position: 64.8--66.8 cm (25.5--26.3 in)
-* Saddle handlebar: 52.2--52.8 cm (20.55--20.79 in)
-* Saddle setback: 5.3--5.7 cm (2.09--2.24 in)
+* Top tube length: 52.2--52.6 cm
+* Seat tube range CC: 53--53.5 cm
+* Seat tube range CT: 54.6--55.1 cm
+* Stem length: 9.4--10.0 cm
+* BB saddle position: 67.6--69.6 cm (26.6--27.4 in)
+* Saddle handlebar: 50.9--51.5 cm (20.00--20.27 in)
+* Saddle setback: 5.5--5.9 cm (2.16--2.32 in)
 * Seatpost type: setback
 
 
