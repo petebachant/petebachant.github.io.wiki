@@ -49,16 +49,16 @@
 
 ### Current measurements
 
-* Crank length: 172.5 mm
+* Crank length: 165 mm
 * Stem length: 90 mm
-* Crank axis to top of saddle: 27.38
-* Saddle tip to handlebars: 19.0 in
-* Saddle tip to crank axis: 1.5 in
+* Crank axis to top of saddle: 27.63 in
+* Saddle tip to handlebars: 19.5 in
+* Saddle tip to crank axis: 2.1 in
 * Saddle tip to sit bones: 8.0 in
 * Saddle tilt: Level (using book on top)
 * Stack:
 * Reach:
-* Sit bones to bars: 27.0
+* Sit bones to bars: 27.5
 
 
 ## General observations
