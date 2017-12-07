@@ -28,8 +28,6 @@
 
 ## 54 cm Specialized Diverge Comp
 
-### Current measurements
-
 * Crank length: 172.5 mm (fitter recommended 170 mm)
 * Stem length: 100 mm (fitter recommended 90 mm)
 * Crank axis to top of saddle: 26.625
@@ -40,14 +38,9 @@
 * Stack: 565 mm 
 * Reach: 380 mm 
 * Sit bones to bars: 28.25"
-* Left foot heel to ball: 7.5"
-* Right foot heel to ball: 7.5" 
-* Cleats are about 7.25" from the approximate heel location (fitter moved inward to widen stance and give right foot some toe out)
 
 
 ## 53 cm Niner RLT-9 Steel
-
-### Current measurements
 
 * Crank length: 165 mm
 * Stem length: 90 mm
@@ -61,9 +54,17 @@
 * Sit bones to bars: 27.5
 
 
+## Shoes
+
+* Left foot heel to ball: 7.5"
+* Right foot heel to ball: 7.5" 
+* Cleats are about 7.5" from the approximate heel location, centered (1.88" from inside at widest part) and straight
+
+
 ## General observations
 
 * Saddle height at 27.5" caused some right knee pain, which went away moving down to 27". However, see below.
 * Knee pain on [90 mile ride from ME to NH](https://www.strava.com/activities/699567204) seems to have been caused by pedaling with knees bowed outward or maybe from saddle too far back.
 * Longer stem with 51 cm Quest seemed to help with lower back pain.
 * After getting pro bike fit, then moving saddle back 3/4 in or so, was getting really bad knee pain, especially on the left. Moving saddle down about 1/2 in helped massively. Probably has something to do with pedaling heel up versus down.
+* With stance widened and feet toed out after fitting, left knee pain got pretty bad. This seems to be relieved by simply pedaling more smoothly around the stroke, and not allowing the left arch to collapse as much, keeping the knee straighter.
