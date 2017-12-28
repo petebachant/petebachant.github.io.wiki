@@ -58,7 +58,7 @@
 
 * Left foot heel to ball: 7.5"
 * Right foot heel to ball: 7.5" 
-* Cleats are about 7.5" from the approximate heel location, centered (1.88" from inside at widest part) and straight
+* Cleats are about 7.75" from the back of the shoe, straight on, and maxed out to keep stance as narrow as possible; keeps ball of foot maybe 0.25" ahead of the pedal axle
 
 
 ## General observations
