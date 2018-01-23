@@ -44,7 +44,7 @@
 
 * Crank length: 165 mm
 * Stem length: 90 mm
-* Crank axis to top of saddle: 27.63 in
+* Crank axis to top of saddle: 27.25 in
 * Saddle tip to handlebars: 19.5 in
 * Saddle tip to crank axis: 2.1 in
 * Saddle tip to sit bones: 8.0 in
