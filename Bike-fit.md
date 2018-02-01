@@ -45,7 +45,7 @@
 * Crank length: 165 mm
 * Stem length: 90 mm
 * Crank axis to top of saddle: 27.25 in
-* Saddle tip to handlebars: 19.5 in
+* Saddle tip to handlebars: 19.44 in
 * Saddle tip to crank axis: 2.1 in
 * Saddle tip to sit bones: 8.0 in
 * Saddle tilt: Level (using book on top)
@@ -59,6 +59,14 @@
 * Left foot heel to ball: 7.5"
 * Right foot heel to ball: 7.5" 
 * Cleats are about 7.75" from the back of the shoe, straight on, and maxed out to keep stance as narrow as possible; keeps ball of foot maybe 0.25" ahead of the pedal axle
+
+
+### Five Ten
+
+* Left cleat side-to-side puts foot as far in as possible
+* Left cleat 7.81" from back of shoe
+* Right cleat centered side-to-side
+* Right cleat 7.63" from back of shoe
 
 
 ## General observations
