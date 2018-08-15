@@ -56,17 +56,9 @@
 
 ## Shoes
 
-* Left foot heel to ball: 7.5"
-* Right foot heel to ball: 7.5" 
-* Cleats are about 7.75" from the back of the shoe, straight on, and maxed out to keep stance as narrow as possible; keeps ball of foot maybe 0.25" ahead of the pedal axle
-
-
-### Five Ten
-
-* Left cleat side-to-side puts foot as far in as possible
-* Left cleat 7.81" from back of shoe
-* Right cleat centered side-to-side
-* Right cleat 7.63" from back of shoe
+* Left foot ball--midpoint: 7.13"
+* Right foot ball--midpoint: 7.00" 
+* Cleats are setup to be centered on ball--midpoint (compensated for back of thickness of shoe), straight on, and maxed out to keep Q-factor as narrow as possible.
 
 
 ## General observations
