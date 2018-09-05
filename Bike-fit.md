@@ -44,21 +44,21 @@
 
 * Crank length: 165 mm
 * Stem length: 90 mm
-* Crank axis to top of saddle: 27.25 in
-* Saddle tip to handlebars: 19.44 in
-* Saddle tip to crank axis: 2.1 in
+* Crank axis to top of saddle: 26.88 in
+* Saddle tip to handlebars: 19.25 in
+* Saddle tip to crank axis: 1.75 in
 * Saddle tip to sit bones: 8.0 in
 * Saddle tilt: Level (using book on top)
 * Stack:
 * Reach:
-* Sit bones to bars: 27.5
 
 
 ## Shoes
 
 * Left foot ball--midpoint: 7.13"
 * Right foot ball--midpoint: 7.00" 
-* Cleats are setup to be centered on ball--midpoint (compensated for back of thickness of shoe), straight on, and maxed out to keep Q-factor as narrow as possible.
+* Right cleat setup to be centered on ball--midpoint (compensated for back of thickness of shoe), straight on, and maxed out to keep Q-factor as narrow as possible.
+* Left foot moved forward an extra 1/8", moved outwards to the max, with a slight toe-out. This seems to help with sitting square on the saddle and knee pain.
 
 
 ## General observations
