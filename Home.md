@@ -11,6 +11,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 * [[OpenFOAM virtual wind tunnel]]
 * [[Foil data Python package]]
 * MIDI light control that follows input signal (so no programming/backing track needed)
+* Strava KOM Hunter -- use user's power curve to find segments that he or she may have a chance to KOM/QOM.
 
 
 ## Project ideas
