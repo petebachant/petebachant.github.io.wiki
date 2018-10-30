@@ -26,6 +26,15 @@
 * Seatpost type: setback
 
 
+## Using wrenchscience.com
+	 
+* Frame Size center-to-center:	50 cm
+* Frame Size center-to-top:	52 cm
+* Overall Reach:	61.95 cm
+* Saddle Height:	68.41 cm
+* Handlebar Width:	40 cm
+
+
 ## 54 cm Specialized Diverge Comp
 
 * Crank length: 172.5 mm (fitter recommended 170 mm)
