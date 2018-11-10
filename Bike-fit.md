@@ -58,8 +58,8 @@
 * Saddle tip to crank axis: 1.75 in
 * Saddle tip to sit bones: 8.0 in
 * Saddle tilt: Level (using book on top)
-* Stack:
-* Reach:
+* Stack: 579 mm
+* Reach: 375 mm
 
 
 ## Shoes
