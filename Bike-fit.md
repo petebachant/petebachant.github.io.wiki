@@ -52,10 +52,10 @@
 ## 53 cm Niner RLT-9 Steel
 
 * Crank length: 165 mm
-* Stem length: 90 mm
-* Crank axis to top of saddle: 26.88 in
-* Saddle tip to handlebars: 19.25 in
-* Saddle tip to crank axis: 1.75 in
+* Stem length: 110 mm
+* Crank axis to top of saddle: 26.75 in
+* Saddle tip to handlebars: 20.0 in
+* Saddle tip to crank axis: 1.63 in
 * Saddle tip to sit bones: 8.0 in
 * Saddle tilt: Level (using book on top)
 * Stack: 579 mm
@@ -66,8 +66,8 @@
 
 * Left foot ball--midpoint: 7.13"
 * Right foot ball--midpoint: 7.00" 
-* Right cleat setup to be centered on ball--midpoint (compensated for back of thickness of shoe), straight on, and maxed out to keep Q-factor as narrow as possible.
-* Left foot moved forward an extra 1/8", moved outwards to the max, with a slight toe-out. This seems to help with sitting square on the saddle and knee pain.
+* Right cleat setup to be centered on ball--midpoint (compensated for back of thickness of shoe) or with the ball 1/4" forward, straight on, and maxed out to keep Q-factor as narrow as possible.
+* Left foot same fore--aft, moved outwards to the max, with a slight toe-out. This seems to help with sitting square on the saddle and knee pain. Definitely have wider Q-factor on left foot when riding on flat pedals.
 
 
 ## General observations
