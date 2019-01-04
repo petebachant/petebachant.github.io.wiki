@@ -10,3 +10,4 @@ Is it possible to think of money as a fluid that "flows" through the economy, ab
 
 * https://medium.com/design-matters-4/money-and-entropy-fc9819ce2a23
 * https://en.wikipedia.org/wiki/Frederick_Soddy
+* https://www.resilience.org/stories/2013-02-06/the-joule-standard/
