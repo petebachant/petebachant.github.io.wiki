@@ -35,6 +35,19 @@
 * Handlebar Width:	40 cm
 
 
+## 51 cm CFR505
+
+* Crank length: 170 mm
+* Stem length: 90 mm
+* Stack: 551.3 mm
+* Reach: 362.6
+* Saddle tilt: level
+* Crank axis to top of saddle: 27.38 in (mark 6 on seatpost with Phenom Comp saddle)
+* Saddle tip to bars: 19.25 in
+* Saddle tip to crank axis: 1.88 in
+* Top of saddle to centerline of bars: 2.5 in
+
+
 ## 54 cm Specialized Diverge Comp
 
 * Crank length: 172.5 mm (fitter recommended 170 mm)
@@ -52,7 +65,7 @@
 ## 53 cm Niner RLT-9 Steel
 
 * Crank length: 165 mm
-* Stem length: 110 mm
+* Stem length: 110 mm (switched to 90 mm)
 * Crank axis to top of saddle: 26.75 in
 * Saddle tip to handlebars: 20.0 in
 * Saddle tip to crank axis: 1.63 in
