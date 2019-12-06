@@ -48,6 +48,14 @@
 * Top of saddle to centerline of bars: 2.5 in
 
 
+## The Truckbike
+
+* Crank length: 170 mm
+* Crank axis to top of saddle: 27.75"
+* Saddle tip to bars: 19.13"
+* Saddle tip to crank axis: 1.63"
+
+
 ## 54 cm Specialized Diverge Comp
 
 * Crank length: 172.5 mm (fitter recommended 170 mm)
