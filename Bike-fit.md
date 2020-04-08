@@ -41,8 +41,8 @@
 * Stem length: 90 mm
 * Stack: 551.3 mm
 * Reach: 362.6
-* Saddle tilt: 2 degrees nose down
-* Crank axis to top of saddle: 27.38 in (mark 6.75 on seatpost with Phenom Comp saddle)
+* Saddle tilt: 1 degree nose down
+* Crank axis to top of saddle: 27.25 in (mark 6.5 on seatpost with Phenom Comp saddle)
 * Saddle tip to bars: 19.5 in
 * Saddle tip to crank axis: 1.88 in
 * Top of saddle to centerline of bars: 2.5 in
