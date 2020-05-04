@@ -1,4 +1,4 @@
-The weight difference between a steel and carbon frame is about 2.5 lbs.
+The weight difference between a steel and carbon frame is about 2.5 lbs. The Niner RLT-9 steel frameset (56 cm) is 2.78 kg and the CFR-505 (size unknown) is 1.66 kg. The 56 cm Niner RLT-9 RDO is 1.65 kg, so that's comparable.
 
 The weight difference between a steel and carbon frame up 
 a steep 5000 ft climb for a 150 lb rider riding at 240 watts is about 1.5 minutes or 4 watts. 
