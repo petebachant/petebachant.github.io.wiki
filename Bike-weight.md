@@ -14,3 +14,5 @@ Now, for a titanium frame, the weight is somewhere in between the two.
 Not worth going Ti over steel for weight, but perhaps comfort.
 
 Also note a 24 oz bottle of water is about 1.5 lbs.
+
+Over a 90 second climb, 2.5 lbs is worth about 6 watts or 1 second.
