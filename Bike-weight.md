@@ -3,7 +3,7 @@ The weight difference between a steel and carbon frame is about 2.5 lbs.
 The weight difference between a steel and carbon frame up 
 a steep 5000 ft climb for a 150 lb rider riding at 240 watts is about 1.5 minutes or 4 watts. 
 Unless racing, it doesn't seem like that's worth the money,
-especially if you could safely lose that weight in 2--3 weeks by eating less.
+especially if you could safely lose that much body weight in 2--3 weeks.
 
 Calculator: http://www.u.arizona.edu/~sandiway/bike/climb.html
 
