@@ -28,6 +28,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 ## Research ideas
 
 * Small riblet vortex generators (v-shaped) for delaying flow separation on foils--done already?
+* [[Enhancing-axial-flow-turbine-wake-recovery]]
 
 
 ## Product ideas
