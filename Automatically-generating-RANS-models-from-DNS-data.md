@@ -11,3 +11,4 @@ I believe there is a bunch of work being done on this at the moment.
 ## Relevant links
 
 * https://petebachant.me/automatically-discovering-the-heat-equation-with-reverse-finite-differencing/
+* https://github.com/petebachant/boundary-layer-turbulence-modeling
