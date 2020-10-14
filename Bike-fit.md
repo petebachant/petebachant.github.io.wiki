@@ -42,16 +42,15 @@
 * Stack: 551.3 mm
 * Reach: 362.6
 * Saddle tilt: 1 degree nose down
-* Crank axis to top of saddle: 27.25 in (mark 6.5 on seatpost with Phenom Comp saddle)
+* Crank axis to top of saddle: 26.25
 * Saddle tip to bars: 19.5 in
 * Saddle tip to crank axis: 1.88 in
-* Top of saddle to centerline of bars: 2.5 in
 
 
 ## The Truckbike
 
 * Crank length: 170 mm
-* Crank axis to top of saddle: 27.75"
+* Crank axis to top of saddle: 26.13"
 * Saddle tip to bars: 19.13"
 * Saddle tip to crank axis: 1.63"
 
