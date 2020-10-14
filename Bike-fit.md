@@ -41,10 +41,10 @@
 * Stem length: 90 mm
 * Stack: 551.3 mm
 * Reach: 362.6
-* Saddle tilt: 1 degree nose down
+* Saddle tilt: 1--2 degrees nose down
 * Crank axis to top of saddle: 26.25
 * Saddle tip to bars: 19.5 in
-* Saddle tip to crank axis: 1.88 in
+* Saddle tip to crank axis: 2.38 in
 
 
 ## The Truckbike
