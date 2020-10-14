@@ -44,7 +44,7 @@
 * Saddle tilt: 1--2 degrees nose down
 * Crank axis to top of saddle: 26.25
 * Saddle tip to bars: 19.5 in
-* Saddle tip to crank axis: 2.38 in
+* Saddle tip to crank axis: 2.63 in
 
 
 ## The Truckbike
