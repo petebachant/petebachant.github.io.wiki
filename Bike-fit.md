@@ -42,8 +42,8 @@
 * Stack: 551.3 mm
 * Reach: 362.6
 * Saddle tilt: 1--2 degrees nose down
-* Crank axis to top of saddle: 26.25
-* Saddle tip to bars: 19.5 in
+* Crank axis to top of saddle: 25.88 in
+* Saddle tip to bars: 20 in
 * Saddle tip to crank axis: 2.63 in
 
 
