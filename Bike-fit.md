@@ -35,6 +35,18 @@
 * Handlebar Width:	40 cm
 
 
+## 52.5 cm top tube Honey Allroads
+
+* Crank length: 170 mm
+* Stem length: 100 mm
+* Stack: 564 mm
+* Reach: 374 mm
+* Saddle tilt: 1--2 degrees nose down
+* Crank axis to top of saddle: 25.88 in
+* Saddle tip to bars: 20 in
+* Saddle tip to crank axis: 2.25 in
+
+
 ## 51 cm CFR505
 
 * Crank length: 170 mm
