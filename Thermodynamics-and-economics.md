@@ -93,6 +93,33 @@ would all Jeff Bezos' assets retain their value if redistributed?
 Is a factory valuable to 100 random people?
 
 
+## Useful wealth
+
+Production of goods or services that can be purchased is what gives money value,
+but production of things that produce those things (like robots) are even more
+valuable.
+
+The COVID-19 pandemic puts some perspective on this.
+Does halting inessential jobs and services reduce the amount of real wealth in
+the economy, or simply shut off streams that allowed the wealth produced
+by essential industries to diffuse out into the population?
+
+Is it efficient to require "non-essential" economic activity in order for wealth to
+be transported, or does this generate more entropy than its worth?
+There's probably a basic income argument in there somewhere.
+
+
+## It all comes down to the sun
+
+Is the solar irradiance the limit for the wealth generation rate on Earth?
+
+Can we simply focus on capturing and storing as much
+solar energy as possible (as food, electrical energy, etc.)
+and be assured the economy will grow?
+
+That consideration of course neglects the distribution.
+
+
 ## Relevant links
 
 * https://medium.com/design-matters-4/money-and-entropy-fc9819ce2a23
