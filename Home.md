@@ -3,6 +3,7 @@ Welcome to my personal wiki. I will probably just use this for random notes.
 
 ## Software ideas
 
+* [[Universal peer review]]
 * [[Traffic wave suppression system]]
 * Bicycle detection system for cars
 * Automated trading for charity or social program
