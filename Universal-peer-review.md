@@ -12,7 +12,7 @@ internet.
 This system must be democratic and highly resistant to corruption such
 that users trust and participate in it.
 
-This could be implemented as an open source browser extension to display
+There should then be a system to track and display
 credibility ratings for authors, intuitions, pieces of content, and
 even reviews and reviewers themselves.
 
