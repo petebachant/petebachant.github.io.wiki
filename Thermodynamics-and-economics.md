@@ -117,7 +117,8 @@ Can we simply focus on capturing and storing as much
 solar energy as possible (as food, electrical energy, etc.)
 and be assured the economy will grow?
 
-That consideration of course neglects the distribution.
+That consideration of course neglects the transport of this wealth after its stored,
+which is a huge problem.
 
 
 ## Relevant links
